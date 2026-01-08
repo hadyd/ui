@@ -14,10 +14,10 @@ export default defineConfig({
   build: {
     lib: {
       entry: path.resolve(__dirname, "src/index.ts"),
-      name: "FeBoCore",
+      name: "MiraeBoCore",
       formats: ["es", "cjs"],
       fileName: (format) =>
-        format === "cjs" ? "fe-bo-core.cjs" : "fe-bo-core.es.js",
+        format === "cjs" ? "bo-core.cjs" : "bo-core.es.js",
     },
     rollupOptions: {
       external: ["react", "react-dom"],

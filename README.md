@@ -1,4 +1,4 @@
-## fe-bo-core design system
+## @mirae/bo-core design system
 
 Reusable React + Tailwind components packaged so you can install straight from a git URL with npm.
 
@@ -6,14 +6,14 @@ Reusable React + Tailwind components packaged so you can install straight from a
 
 ```bash
 # pick the protocol/tag/branch that matches your repo hosting
-npm install <git-url-to-fe-bo-core>#main
+npm install <git-url-to-bo-core>#main
 ```
 
 Then import the compiled styles and components:
 
 ```tsx
-import "fe-bo-core/style.css"
-import { Button, Sidebar, AppSidebar, AppLayout } from "fe-bo-core"
+import "@mirae/bo-core/style.css"
+import { Button, Sidebar, AppSidebar, AppLayout } from "@mirae/bo-core"
 ```
 
 ### Build the package

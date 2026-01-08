@@ -1,25 +1,25 @@
 {
-  "name": "fe-bo-core",
+  "name": "@mirae/bo-core",
   "version": "0.1.0",
   "description": "Design system React components ready for git/npm installation.",
   "type": "module",
-  "main": "./dist/fe-bo-core.cjs",
-  "module": "./dist/fe-bo-core.es.js",
+  "main": "./dist/bo-core.cjs",
+  "module": "./dist/bo-core.es.js",
   "types": "./dist/types/index.d.ts",
-  "style": "./dist/fe-bo-core.css",
+  "style": "./dist/bo-core.css",
   "exports": {
     ".": {
       "types": "./dist/types/index.d.ts",
-      "import": "./dist/fe-bo-core.es.js",
-      "require": "./dist/fe-bo-core.cjs"
+      "import": "./dist/bo-core.es.js",
+      "require": "./dist/bo-core.cjs"
     },
-    "./style.css": "./dist/fe-bo-core.css"
+    "./style.css": "./dist/bo-core.css"
   },
   "files": [
     "dist"
   ],
   "sideEffects": [
-    "./dist/fe-bo-core.css"
+    "./dist/bo-core.css"
   ],
   "scripts": {
     "dev": "vite",
